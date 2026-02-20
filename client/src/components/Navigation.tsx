@@ -26,9 +26,8 @@ export function Navigation() {
 
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled ? "bg-background/80 backdrop-blur-md border-b border-white/5 py-4" : "bg-transparent py-6"
-      }`}
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? "bg-background/80 backdrop-blur-md border-b border-white/5 py-4" : "bg-transparent py-6"
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
         <ScrollLink
@@ -40,7 +39,7 @@ export function Navigation() {
           <div className="p-2 bg-primary/20 rounded-lg group-hover:bg-primary/30 transition-colors">
             <Terminal className="w-6 h-6 text-primary group-hover:text-accent transition-colors" />
           </div>
-          <span className="font-display font-bold text-xl tracking-tight text-white">DEV.FOLIO</span>
+          <span className="font-display font-bold text-xl tracking-tight text-white">Dhanushree GM</span>
         </ScrollLink>
 
         {/* Desktop Nav */}
@@ -60,9 +59,6 @@ export function Navigation() {
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all group-hover:w-full group-[.active]:w-full" />
             </ScrollLink>
           ))}
-          <Button variant="outline" className="ml-4 border-primary/20 hover:bg-primary/20 hover:text-white transition-all hover:scale-105 active:scale-95">
-            Resume
-          </Button>
         </div>
 
         {/* Mobile Menu Button */}
